@@ -2,7 +2,7 @@
 
 I'm Gökçe. Here, I build AI-native tools, dig into internals, and experiment with interfaces. Shipping fast, learning in public, and embracing a bit of chaos.
 
-On GitHub, I've pushed **2352** commits, received **[11935 stars](https://github.com/agmmnn?tab=repositories&sort=stargazers&type=source)** across **[116 public projects](https://github.com/agmmnn?tab=repositories&q=&type=public&language=&sort=)**.
+On GitHub, I've pushed **2380** commits, received **[11957 stars](https://github.com/agmmnn?tab=repositories&sort=stargazers&type=source)** across **[117 public projects](https://github.com/agmmnn?tab=repositories&q=&type=public&language=&sort=)**.
 
 [![gpg](https://img.shields.io/badge/gpg-399BB7FF25D68355-313131?style=flat&labelColor=4f4f4f&color=313131)](https://github.com/agmmnn.gpg) [![views](https://komarev.com/ghpvc/?username=agmmnn&style=flat&color=313131&label=views)](https://github.com/agmmnn) [![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/gokmrd) [![Medium](https://img.shields.io/badge/Medium-12100E?style=flat&logo=medium&logoColor=white)](https://medium.com/@agmmnn) [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-ffcc4d?style=flat&logo=huggingface&logoColor=&color=black)](https://huggingface.co/agmmnn) [![Kaggle](https://img.shields.io/badge/Kaggle-035a7d?style=flat&logo=kaggle&logoColor=white)](https://www.kaggle.com/agmmnn/datasets)
 
@@ -12,13 +12,13 @@ On GitHub, I've pushed **2352** commits, received **[11935 stars](https://github
 ⁛ &nbsp;**Projects**
 
 - [**Tauri UI**: Create modern desktop apps](https://github.com/agmmnn/tauri-ui)
-- [**Awesome Blender**: Curated Blender add-ons & 3D resources](https://awesome-blender.vercel.app/)
+- [**Awesome Blender**: Curated 3D resources](https://awesome-blender.vercel.app/)
 - [**Viraliz**: Agentic TikTok slideshow studio with MCP](https://github.com/agmmnn/viraliz)
 - [**Ray Menu**: Radial pie menu for the web](https://github.com/agmmnn/ray-menu)
 - [**NotebookLM SDK**: TypeScript/Node.js SDK for NotebookLM](https://github.com/agmmnn/notebooklm-sdk)
 - [**EtyMap**: Etymology map](https://etymap.vercel.app/)
 
-* 🤖 `ai & agents` · [desktop-feel](https://github.com/agmmnn/desktop-feel), [sub2gen](https://github.com/agmmnn/sub2gen), [n8n-nodes-notebooklm-sdk](https://github.com/agmmnn/n8n-nodes-notebooklm-sdk)
+* 🦄 `ai` · [desktop-feel](https://github.com/agmmnn/desktop-feel), [sub2gen](https://github.com/agmmnn/sub2gen), [n8n-nodes-notebooklm-sdk](https://github.com/agmmnn/n8n-nodes-notebooklm-sdk)
 * 🔮 `collections` · [awesome-blender](https://github.com/agmmnn/awesome-blender), [turkish-nlp-resources](https://github.com/agmmnn/turkish-nlp-resources), [tr-domains](https://github.com/agmmnn/tr-domains)
 * 🏺 `utils` · [polydown](https://github.com/agmmnn/polydown), [tauri-controls](https://github.com/agmmnn/tauri-controls), [badgewind](https://github.com/agmmnn/badgewind)
 * 🧩 `extensions` · [x-bulk-clean](https://github.com/agmmnn/x-bulk-clean), [bookmark-otter](https://github.com/agmmnn/bookmark-otter)
