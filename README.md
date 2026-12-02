@@ -12,14 +12,17 @@ On GitHub, I've pushed **2352** commits, received **[11935 stars](https://github
 ⁛ &nbsp;**Projects**
 
 - [**Tauri UI**: Create modern desktop apps](https://github.com/agmmnn/tauri-ui)
+- [**Awesome Blender**: Curated Blender add-ons & 3D resources](https://awesome-blender.vercel.app/)
+- [**Viraliz**: Agentic TikTok slideshow studio with MCP](https://github.com/agmmnn/viraliz)
 - [**Ray Menu**: Radial pie menu for the web](https://github.com/agmmnn/ray-menu)
 - [**NotebookLM SDK**: TypeScript/Node.js SDK for NotebookLM](https://github.com/agmmnn/notebooklm-sdk)
 - [**EtyMap**: Etymology map](https://etymap.vercel.app/)
 
+* 🤖 `ai & agents` · [desktop-feel](https://github.com/agmmnn/desktop-feel), [sub2gen](https://github.com/agmmnn/sub2gen), [n8n-nodes-notebooklm-sdk](https://github.com/agmmnn/n8n-nodes-notebooklm-sdk)
 * 🔮 `collections` · [awesome-blender](https://github.com/agmmnn/awesome-blender), [turkish-nlp-resources](https://github.com/agmmnn/turkish-nlp-resources), [tr-domains](https://github.com/agmmnn/tr-domains)
 * 🏺 `utils` · [polydown](https://github.com/agmmnn/polydown), [tauri-controls](https://github.com/agmmnn/tauri-controls), [badgewind](https://github.com/agmmnn/badgewind)
 * 🧩 `extensions` · [x-bulk-clean](https://github.com/agmmnn/x-bulk-clean), [bookmark-otter](https://github.com/agmmnn/bookmark-otter)
-* ⌨️ `cli` · [syn](https://github.com/agmmnn/syn), [nis](https://github.com/agmmnn/nisanyan-cli), [tdk](https://github.com/agmmnn/tdk-cli), [tureng](https://github.com/agmmnn/turengcli), [etym](https://github.com/agmmnn/etym-cli)
+* ⌨️ `cli` · [devpurge](https://github.com/agmmnn/devpurge), [syn](https://github.com/agmmnn/syn), [eksitui](https://github.com/agmmnn/eksitui), [nis](https://github.com/agmmnn/nisanyan-cli), [tdk](https://github.com/agmmnn/tdk-cli), [tureng](https://github.com/agmmnn/turengcli), [etym](https://github.com/agmmnn/etym-cli)
 * 🩻 `reverse-eng` · [eksiapi](https://github.com/agmmnn/eksiapi), [fineartdown](https://github.com/agmmnn/fineartdown), [pushkin](https://github.com/agmmnn/pushkin-downloader)
 
 ❯ &nbsp;**[Posts](https://medium.com/@agmmnn)**
